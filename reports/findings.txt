@@ -1,0 +1,16 @@
+Titanic Survival Analysis - Findings
+
+1. Females had a significantly higher survival rate than males.
+
+2. First-class passengers showed better survival rates compared to second-class and third-class passengers.
+
+3. Most passengers were between 20 and 40 years old.
+
+4. Passengers who paid higher fares were more likely to survive.
+
+5. Passenger class had a strong influence on fare amount.
+
+6. The dataset contained missing values that were handled during data cleaning.
+
+Conclusion:
+The analysis indicates that gender, passenger class, and fare were important factors affecting survival on the Titanic.
